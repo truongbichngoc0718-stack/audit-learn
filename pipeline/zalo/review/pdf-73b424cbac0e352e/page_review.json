@@ -1,0 +1,217 @@
+[
+  {
+    "page": 1,
+    "reason": "verify message boundaries, attribution and cross-page continuation"
+  },
+  {
+    "page": 2,
+    "reason": "verify message boundaries, attribution and cross-page continuation"
+  },
+  {
+    "page": 3,
+    "reason": "verify message boundaries, attribution and cross-page continuation"
+  },
+  {
+    "page": 4,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 4,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p004-i001",
+      "pdf-73b424cbac0e352e-p004-i002"
+    ]
+  },
+  {
+    "page": 5,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 5,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p005-i001",
+      "pdf-73b424cbac0e352e-p005-i002",
+      "pdf-73b424cbac0e352e-p005-i003",
+      "pdf-73b424cbac0e352e-p005-i004"
+    ]
+  },
+  {
+    "page": 6,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 6,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p006-i001"
+    ]
+  },
+  {
+    "page": 7,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p007-i001",
+      "pdf-73b424cbac0e352e-p007-i002"
+    ]
+  },
+  {
+    "page": 7,
+    "reason": "verify message boundaries, attribution and cross-page continuation"
+  },
+  {
+    "page": 8,
+    "reason": "verify message boundaries, attribution and cross-page continuation"
+  },
+  {
+    "page": 9,
+    "reason": "verify message boundaries, attribution and cross-page continuation"
+  },
+  {
+    "page": 10,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 10,
+    "reason": "verify message boundaries, attribution and cross-page continuation"
+  },
+  {
+    "page": 11,
+    "reason": "verify message boundaries, attribution and cross-page continuation"
+  },
+  {
+    "page": 12,
+    "reason": "verify message boundaries, attribution and cross-page continuation"
+  },
+  {
+    "page": 13,
+    "reason": "verify message boundaries, attribution and cross-page continuation"
+  },
+  {
+    "page": 14,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 14,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p014-i001",
+      "pdf-73b424cbac0e352e-p014-i002"
+    ]
+  },
+  {
+    "page": 15,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 15,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p015-i001",
+      "pdf-73b424cbac0e352e-p015-i002",
+      "pdf-73b424cbac0e352e-p015-i003"
+    ]
+  },
+  {
+    "page": 16,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 16,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p016-i001",
+      "pdf-73b424cbac0e352e-p016-i002",
+      "pdf-73b424cbac0e352e-p016-i003",
+      "pdf-73b424cbac0e352e-p016-i004",
+      "pdf-73b424cbac0e352e-p016-i005"
+    ]
+  },
+  {
+    "page": 17,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 17,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p017-i001",
+      "pdf-73b424cbac0e352e-p017-i002",
+      "pdf-73b424cbac0e352e-p017-i003"
+    ]
+  },
+  {
+    "page": 18,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 18,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p018-i001",
+      "pdf-73b424cbac0e352e-p018-i002"
+    ]
+  },
+  {
+    "page": 19,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 19,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p019-i001"
+    ]
+  },
+  {
+    "page": 20,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 20,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p020-i001",
+      "pdf-73b424cbac0e352e-p020-i002",
+      "pdf-73b424cbac0e352e-p020-i003"
+    ]
+  },
+  {
+    "page": 21,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 21,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p021-i001",
+      "pdf-73b424cbac0e352e-p021-i002",
+      "pdf-73b424cbac0e352e-p021-i003"
+    ]
+  },
+  {
+    "page": 22,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 22,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p022-i001",
+      "pdf-73b424cbac0e352e-p022-i002"
+    ]
+  },
+  {
+    "page": 23,
+    "reason": "image or text without a recoverable message header; inspect page and adjacent context"
+  },
+  {
+    "page": 23,
+    "reason": "inspect all embedded images and establish message links",
+    "image_refs": [
+      "pdf-73b424cbac0e352e-p023-i001",
+      "pdf-73b424cbac0e352e-p023-i002"
+    ]
+  }
+]

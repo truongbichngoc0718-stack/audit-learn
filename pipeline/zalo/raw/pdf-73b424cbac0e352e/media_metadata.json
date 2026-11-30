@@ -1,0 +1,282 @@
+[
+  {
+    "image_id": "pdf-73b424cbac0e352e-p004-i001",
+    "page_number": 4,
+    "sha256": "4e328caf5b8b616c507d11e2ac7ce20f951e78d082d8c3c30136e9b85d6e0837",
+    "file": "assets\\pdf-73b424cbac0e352e\\p004-i001-4e328caf5b8b.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p004-i002",
+    "page_number": 4,
+    "sha256": "306d05a5d063fcdb24bba30431b40a52e49c580cf93166a0d28984120a41e7ee",
+    "file": "assets\\pdf-73b424cbac0e352e\\p004-i002-306d05a5d063.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p005-i001",
+    "page_number": 5,
+    "sha256": "fafb5b9583b5f1b4f16f5d7762da313383ad1eda1919a87e28126dc6c18bfc53",
+    "file": "assets\\pdf-73b424cbac0e352e\\p005-i001-fafb5b9583b5.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p005-i002",
+    "page_number": 5,
+    "sha256": "2394fc23ded36d4fc5e37d3c4ad9395db7d92c5277538603a04e539865b43080",
+    "file": "assets\\pdf-73b424cbac0e352e\\p005-i002-2394fc23ded3.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p005-i003",
+    "page_number": 5,
+    "sha256": "9b3c4b1f65ac6030c7255a30d8ce3c7a84250df04b54fa4d0cccb81e2612ca26",
+    "file": "assets\\pdf-73b424cbac0e352e\\p005-i003-9b3c4b1f65ac.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p005-i004",
+    "page_number": 5,
+    "sha256": "c3804838626f4a75c64f0a6540c578e94f4e44070d27dd7d1a5a9c96b7464965",
+    "file": "assets\\pdf-73b424cbac0e352e\\p005-i004-c3804838626f.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p006-i001",
+    "page_number": 6,
+    "sha256": "8e30b1f4caac3223b4021836b9f0830ff0b36f07ca15c492a3c4b81f20ea3bae",
+    "file": "assets\\pdf-73b424cbac0e352e\\p006-i001-8e30b1f4caac.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p007-i001",
+    "page_number": 7,
+    "sha256": "29df84dc7a2c7f4b01e2770bc75439527e2f8cc5a04296c66e492d85cdfa25c9",
+    "file": "assets\\pdf-73b424cbac0e352e\\p007-i001-29df84dc7a2c.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p007-i002",
+    "page_number": 7,
+    "sha256": "39838bf44107f15fa486775015d483ad54a1cc259eb11982bcefc94d90348cd4",
+    "file": "assets\\pdf-73b424cbac0e352e\\p007-i002-39838bf44107.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p014-i001",
+    "page_number": 14,
+    "sha256": "127008ef43a19d4f9f261ee97baf58e9bcacba726e134b705edd4137099f4426",
+    "file": "assets\\pdf-73b424cbac0e352e\\p014-i001-127008ef43a1.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p014-i002",
+    "page_number": 14,
+    "sha256": "880980fb6bc83b2e42b179935010e82ad6584994807162f52323e49364dd23fe",
+    "file": "assets\\pdf-73b424cbac0e352e\\p014-i002-880980fb6bc8.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p015-i001",
+    "page_number": 15,
+    "sha256": "95fd55491e175868c7144da3c377cf8812fddf1f2e3a933fbaaaa5b9e27acd53",
+    "file": "assets\\pdf-73b424cbac0e352e\\p015-i001-95fd55491e17.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p015-i002",
+    "page_number": 15,
+    "sha256": "ea7113f7de3e0aaad0c2f2e5adf6460375974c2566ffd2e3e1552d17f2a76a3e",
+    "file": "assets\\pdf-73b424cbac0e352e\\p015-i002-ea7113f7de3e.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p015-i003",
+    "page_number": 15,
+    "sha256": "255403f2319f8e9434466a07c97ff463e56d6ca27dfb7ec8245f763d03aa80db",
+    "file": "assets\\pdf-73b424cbac0e352e\\p015-i003-255403f2319f.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p016-i001",
+    "page_number": 16,
+    "sha256": "24852fd5f1b1d580336e44eec38b3b531f83ebdbae0f4989efdced68f123b5eb",
+    "file": "assets\\pdf-73b424cbac0e352e\\p016-i001-24852fd5f1b1.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p016-i002",
+    "page_number": 16,
+    "sha256": "bc045be7a52e0fca90e506b9204a8a1809644508cc2099fda8acc30018a313c8",
+    "file": "assets\\pdf-73b424cbac0e352e\\p016-i002-bc045be7a52e.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p016-i003",
+    "page_number": 16,
+    "sha256": "0ef315d655e031de90bd969aca710c45cfdaa97dbad73ba8d32a662bf2e78bcb",
+    "file": "assets\\pdf-73b424cbac0e352e\\p016-i003-0ef315d655e0.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p016-i004",
+    "page_number": 16,
+    "sha256": "c86e55ee9fb1e5ae79c38bb2dbc807e47c35ac62542f1d685fd209ea6530cfde",
+    "file": "assets\\pdf-73b424cbac0e352e\\p016-i004-c86e55ee9fb1.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p016-i005",
+    "page_number": 16,
+    "sha256": "736cb3fc4f6c164072edbb4370d51c278c2fc2c013810523dad2de5ecebf3ba5",
+    "file": "assets\\pdf-73b424cbac0e352e\\p016-i005-736cb3fc4f6c.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p017-i001",
+    "page_number": 17,
+    "sha256": "b602e38d0cec117d023c3489038ad12e237bf1d7ded2289543209d2e3194fb20",
+    "file": "assets\\pdf-73b424cbac0e352e\\p017-i001-b602e38d0cec.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p017-i002",
+    "page_number": 17,
+    "sha256": "5f5e843e97d2cce72b5512ce171aa50bd46ef11785c94da16d7a2e188eff05a2",
+    "file": "assets\\pdf-73b424cbac0e352e\\p017-i002-5f5e843e97d2.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p017-i003",
+    "page_number": 17,
+    "sha256": "9c9f1651692653b6ca917834f852eacdb2326a074ca1d3fa45ac69fae70600f6",
+    "file": "assets\\pdf-73b424cbac0e352e\\p017-i003-9c9f16516926.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p018-i001",
+    "page_number": 18,
+    "sha256": "93b576306e2a2d17ae3a1848a27eb9707c58c891e88fc9f1f35e760e3e768183",
+    "file": "assets\\pdf-73b424cbac0e352e\\p018-i001-93b576306e2a.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p018-i002",
+    "page_number": 18,
+    "sha256": "492a4beefdbaea39cd243d04c31f1f719ef65b1fe11447965c3b64a5e948ff6b",
+    "file": "assets\\pdf-73b424cbac0e352e\\p018-i002-492a4beefdba.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p019-i001",
+    "page_number": 19,
+    "sha256": "14dec220c2c165927495700dbcf4116d6740c80e44801061afc06251eacdcb07",
+    "file": "assets\\pdf-73b424cbac0e352e\\p019-i001-14dec220c2c1.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p020-i001",
+    "page_number": 20,
+    "sha256": "a1d93b9f0e04bb96eff4103762eb627b51cf61833550cdf00da89bfd16acb767",
+    "file": "assets\\pdf-73b424cbac0e352e\\p020-i001-a1d93b9f0e04.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p020-i002",
+    "page_number": 20,
+    "sha256": "bf424afb1b39508e387561f85231c09eccf71b8c74bdc862c1e7fd671ab35f90",
+    "file": "assets\\pdf-73b424cbac0e352e\\p020-i002-bf424afb1b39.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p020-i003",
+    "page_number": 20,
+    "sha256": "6eedc938e4efd3dc72c4bd92d3eda874584b57d584ceeb6a489f34bea56dbc9b",
+    "file": "assets\\pdf-73b424cbac0e352e\\p020-i003-6eedc938e4ef.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p021-i001",
+    "page_number": 21,
+    "sha256": "3ae388a267d0b793ed2e500c7e4fd1916770513715c3eb82727023dadb2f611f",
+    "file": "assets\\pdf-73b424cbac0e352e\\p021-i001-3ae388a267d0.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p021-i002",
+    "page_number": 21,
+    "sha256": "f307a7ecd980719de1c9f59704d3bf0ca3e2d68304571b0bd3d84a2518694323",
+    "file": "assets\\pdf-73b424cbac0e352e\\p021-i002-f307a7ecd980.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p021-i003",
+    "page_number": 21,
+    "sha256": "1ba3a6c4533d1a1ee5c9795f96644c3a50e0f98ce8c551bf33a762cd0b01502e",
+    "file": "assets\\pdf-73b424cbac0e352e\\p021-i003-1ba3a6c4533d.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p022-i001",
+    "page_number": 22,
+    "sha256": "3b876216f9592635e360fb05db7f3615bdc1083c9b47f30f493252ceed9acbe3",
+    "file": "assets\\pdf-73b424cbac0e352e\\p022-i001-3b876216f959.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p022-i002",
+    "page_number": 22,
+    "sha256": "b06dd22622601ff6b3a1c0bc70dbe11730d28747e68a83a2c83c1cc256b0ea07",
+    "file": "assets\\pdf-73b424cbac0e352e\\p022-i002-b06dd2262260.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p023-i001",
+    "page_number": 23,
+    "sha256": "bc44c8bfdb73f5b058b63fe079adbb728a0f6b126f07d07297784a56e9f1a807",
+    "file": "assets\\pdf-73b424cbac0e352e\\p023-i001-bc44c8bfdb73.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  },
+  {
+    "image_id": "pdf-73b424cbac0e352e-p023-i002",
+    "page_number": 23,
+    "sha256": "2c7f6658ea6f4240c927879a49d1ae01c6266db6031fadfdd1bd243e2493c3f3",
+    "file": "assets\\pdf-73b424cbac0e352e\\p023-i002-2c7f6658ea6f.png",
+    "image_link_status": "needs_review",
+    "manual_review_required": true
+  }
+]

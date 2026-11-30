@@ -1,0 +1,12 @@
+{
+  "document_id": "pdf-73b424cbac0e352e",
+  "source_page": 1,
+  "review_method": "visual comparison with rendered PDF page and extracted message candidates",
+  "records": [
+    {"question_ref": "pdf-73b424cbac0e352e-p001-m001", "answer_ref": "pdf-73b424cbac0e352e-p001-m002", "topic": "Capital transfer", "context_status": "linked in source", "legal_verification_status": "not_verified", "human_review_status": "pending"},
+    {"question_ref": "pdf-73b424cbac0e352e-p001-m003", "answer_ref": "pdf-73b424cbac0e352e-p001-m004", "topic": "Finance lease depreciation", "context_status": "linked in source", "legal_verification_status": "not_verified", "human_review_status": "pending"},
+    {"question_ref": "pdf-73b424cbac0e352e-p001-m007", "answer_ref": "pdf-73b424cbac0e352e-p001-m008", "topic": "Share awards and options", "context_status": "linked in source", "legal_verification_status": "not_verified", "human_review_status": "pending"}
+  ],
+  "other_messages": [{"message_ref": "pdf-73b424cbac0e352e-p001-m005", "classification": "acknowledgement"}, {"message_ref": "pdf-73b424cbac0e352e-p001-m006", "classification": "administrative announcement"}],
+  "note": "Source comparison does not verify legal accuracy, lecturer identity independently, or permission for publication. Original text remains in the page and candidate files."
+}

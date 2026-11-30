@@ -52,6 +52,7 @@ export default defineConfig({
           { label: 'D5 · Flashcard', link: '/d/drill/' },
           { label: 'D6 · Máy tính', link: '/d/calc/' },
           { label: 'D7 · Bảng thuế', link: '/d/tables/' },
+          { label: 'Hỏi đáp cùng giảng viên', link: '/d/lecturer-notes/' },
         ] },
         { label: 'E · Ôn test MT (Aptitude)', collapsed: true, items: [
           { label: 'E0 · Start here', link: '/e/' },
