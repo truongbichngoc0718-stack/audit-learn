@@ -32,6 +32,7 @@ export default defineConfig({
         { label: 'A3 · Phần hành', collapsed: true, items: [{ autogenerate: { directory: 'a/3' } }] },
         { label: 'A4 · Ghi finding', collapsed: true, items: [{ autogenerate: { directory: 'a/4' } }] },
         { label: 'Bản đồ giấy làm việc VACPA', link: '/glv/' },
+        { label: 'Skill · Lộ trình kỹ năng', link: '/skill/' },
         { label: 'Thư viện', collapsed: true, items: [{ autogenerate: { directory: 'thu-vien' } }] },
         { label: 'B · Excel & Power BI', collapsed: true, items: [{ autogenerate: { directory: 'b' } }] },
         { label: 'C · ACCA Audit & Assurance', collapsed: true, items: [
