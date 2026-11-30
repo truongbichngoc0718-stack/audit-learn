@@ -1,0 +1,63 @@
+---
+title: "Luyện tình huống F6 · tài liệu học viên"
+description: "Chọn dạng bài, tự lập lời giải và đối chiếu với công cụ TX-VNM hiện có."
+id: d-practice-hv
+nhanh: D
+phan: d8
+loai: thue
+nguon: ["Tài liệu HV-20260103T040140Z-3-001.zip"]
+style_version: "D-1.0-draft"
+---
+
+Bộ tài liệu học viên gồm slide, đề thực hành và đáp án, cùng hai đề mock. Tài liệu syllabus và bảng thuế trong bộ ghi **June/December 2025**; các tình huống dưới đây chủ yếu dùng dữ kiện năm 2024. Dùng chúng để luyện phương pháp, rồi đối chiếu quy định và bảng thuế của kỳ bạn dự thi. Không mặc định đáp án cũ còn áp dụng.
+
+## Cách luyện
+
+1. Đọc yêu cầu và lập bảng dữ kiện; xác định kỳ tính thuế, đơn vị tiền và khoản đã gồm VAT hay chưa.
+2. Viết từng bước tính, nêu lý do điều chỉnh và ghi `0` cho khoản đề yêu cầu liệt kê nhưng không cần điều chỉnh.
+3. So sánh cách làm với đáp án gốc; kiểm tra lại quy tắc và số liệu theo kỳ thi hiện tại.
+
+## CIT · Từ lợi nhuận kế toán đến thu nhập chịu thuế
+
+**Tình huống HDG JSC:** một doanh nghiệp tư vấn ghi nhận doanh thu trước khi công việc hoàn tất, có chi phúc lợi và thu hồi nợ đã xóa. Bài yêu cầu điều chỉnh từ lợi nhuận trước thuế, bao gồm cả khoản không điều chỉnh. Nguồn: `CIT QUESTION.docx`, mục HDG JSC; đáp án `CIT answer.xlsx`, sheet `HDG JSC`.
+
+**Tự kiểm tra:**
+
+- Khoản nào đã nằm trong lợi nhuận kế toán? Tránh cộng hoặc trừ hai lần.
+- Với từng khoản điều chỉnh, ghi dữ kiện, hướng điều chỉnh và lý do; xem điều kiện chứng từ của từng khoản.
+- Đối với chi phí liên quan đến doanh thu ghi nhận trước, đọc kỹ giả định và văn bản chấp thuận nêu trong đề thay vì áp dụng máy móc cho mọi trường hợp.
+
+Mở [cây chi phí CIT](/d/decide/cit-deductible/) và [máy tính thuế](/d/calc/).
+
+## CIT · Khấu hao tài sản
+
+**Tình huống Lam Son:** xác định khấu hao được trừ cho các tài sản dùng trong kinh doanh và tài sản nhận để thanh toán nợ. Nguồn: `CIT QUESTION.docx`, mục Lam Son Ltd. Các chi tiết của từng tài sản nằm trong bảng của đề gốc; cần đọc bảng trước khi tính.
+
+**Tự kiểm tra:** lập một dòng cho mỗi tài sản: mục đích sử dụng, nguyên giá, thời gian sử dụng, số tháng và khoản điều chỉnh. Không giả định mọi tài sản nhận về đều đã đưa vào sử dụng. Xem [Tax Atlas](/d/atlas/) để tra thẻ liên quan.
+
+## VAT · Thuế đầu vào và cách trình bày
+
+**Tình huống Hoang Ha:** xét hóa đơn chưa kê khai, xe đưa đón, ô tô, quà khuyến mại và hàng bị hư hỏng có bảo hiểm. Nguồn: `VAT QUESTION.docx`, mục Hoang Ha Co; đáp án `VAT_Answer.xlsx`, sheet `Hoang Ha`.
+
+**Tự kiểm tra:** tách VAT đầu vào được và không được khấu trừ theo từng nghiệp vụ; ghi rõ điều kiện và số liệu của đề. Phân biệt hàng chịu thuế suất 0% với hàng không chịu thuế. Dùng [cây VAT đầu vào](/d/decide/vat-input/) và [cây VAT treatment](/d/decide/vat-treatment/) để kiểm tra hướng phân tích.
+
+## FCT · Giá net, gross và phân tách hợp đồng
+
+**Tình huống CNB:** nhà thầu nước ngoài báo giá cho dự án xây dựng; đề yêu cầu xem chi phí linh kiện, phần thuê ngoài, giá hợp đồng tách từng phần và giá trọn gói. Nguồn: `FCT question.docx`, mục CNB Co.
+
+**Tự kiểm tra:**
+
+- Đánh dấu rõ giá yêu cầu đã gồm CIT nhưng chưa gồm VAT; không nhầm với giá nhà thầu mong muốn nhận sau mọi khoản thuế.
+- Xác định từng phần hàng hóa, dịch vụ và khoản thuê ngoài theo dữ kiện, sau đó trình bày cơ sở tính và gross-up theo yêu cầu của hợp đồng.
+- So sánh cách xử lý giá tách riêng với giá trọn gói; tra bảng thuế của kỳ thi thay vì chép tỷ lệ từ đáp án cũ.
+
+Mở [cây tính FCT](/d/decide/fct-compute/) và [cây chọn phương pháp](/d/decide/fct-method/).
+
+## Thực hành mock
+
+| Bộ | Đề | Đáp án trong ZIP |
+|---|---|---|
+| Mock 1 | `Taxation_Buổi 9_MOCK EXAM_1_Question.pdf` | `MOCK EXAM 1_Section B_Answer.xlsx` |
+| Mock 2 | `Taxation_buổi 10.pdf` | `MOCK EXAM 2_ Section B_answers.docx (1).xlsx` |
+
+Làm bài có bấm giờ, ghi lại câu sai và chủ đề cần ôn trong [kho đề](/d/exam-bank/) hoặc [bẫy đề](/d/traps/). Hai file đáp án được đặt tên là Section B; không giả định chúng chứa đáp án cho toàn bộ Section A. Tài liệu gốc hiện nằm trong ZIP trên máy, không được tải lên website này.
